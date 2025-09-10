@@ -16,3 +16,24 @@ Sistema de monitoramento e identificação de bobinas resfriadas a frio para a A
 - **Equipe:** Equipe 8  
 
 ---
+
+## 🚀 Como Executar o Projeto
+
+### Pré-requisitos
+
+- [ ] Instalar **Node.js** (versão XX) ou **Python** (versão XX)  
+- [ ] Instalar dependências  
+
+### Passos
+```bash
+# Clonar o repositório
+git clone https://github.com/projetos-eca/2025.2-equipe8-controleTempBobinas.git
+
+# Acessar a pasta
+cd 2025.2-G5-fila-taxi
+
+# Instalar dependências (exemplo em Node.js)
+npm install
+
+# Executar
+npm start
